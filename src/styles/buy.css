@@ -1,0 +1,130 @@
+/* Buy Issues Page */
+
+.buy {
+  width: 100%;
+  min-width: 0;
+  min-height: 100svh;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #000;
+  color: #fff;
+}
+
+/* Page Header */
+
+.buy__header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.buy__header h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.buy__header p {
+  margin: 0;
+  color: #aaa;
+  font-size: 16px;
+}
+
+/* Magazine Grid */
+
+.buy__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Magazine Card */
+
+.buy__card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #333;
+  border-radius: 12px;
+  background: #171717;
+}
+
+/* Magazine Cover */
+
+.buy__cover {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3 / 4;
+  padding: 12px;
+  background: #252525;
+  color: #aaa;
+  text-align: center;
+}
+
+.buy__cover span {
+  font-size: 14px;
+}
+
+/* Magazine Information */
+
+.buy__details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.buy__details h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.buy__price {
+  margin: 0;
+  color: #ccc;
+  font-size: 15px;
+}
+
+/* Purchase Button */
+
+.buy__button {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #1d9bf0;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.buy__button:disabled {
+  background: #444;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+  .buy {
+    padding: 16px;
+    padding-bottom: 72px;
+  }
+
+  .buy__header h1 {
+    font-size: 26px;
+  }
+
+  .buy__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .buy__card {
+    width: 100%;
+  }
+}

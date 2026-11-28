@@ -12,7 +12,7 @@ const navItems = [
   ["•••", "Buy Issue"],
 ];
 
-function Sidebar({ activePage, onHome, onLogout, onProfile }) {
+function Sidebar({ activePage, onHome, onLogout, onProfile, onBuyIssue }) {
   const [user, setUser] = useState(null);
   const [isAuthLoading, setIsAuthLoading] = useState(true);
 
@@ -48,7 +48,9 @@ function Sidebar({ activePage, onHome, onLogout, onProfile }) {
                 ? onHome
                 : label === "Profile"
                   ? onProfile
-                  : undefined
+                  : label === "Buy Issue"
+                    ? onBuyIssue
+                    : undefined
             }
           >
             <span aria-hidden="true">{icon}</span>

@@ -20,6 +20,7 @@ import ProfileSetup from "./ProfileSetup";
 import Rightbar from "./Rightbar";
 import Sidebar from "./Sidebar";
 import Timeline from "./Timeline";
+import Buy from "./Buy";
 
 const postsCollection = collection(db, "posts");
 const WRITE_TIMEOUT_MS = 10000;
@@ -209,6 +210,7 @@ function Dashboard() {
         onCompose={() => composerRef.current?.focus()}
         onLogout={handleLogout}
         onProfile={() => setActivePage("profile")}
+        onBuyIssue={() => setActivePage("buy-issue")}
       />
       {error && (
         <p className="dashboard__error" role="alert">
@@ -234,6 +236,8 @@ function Dashboard() {
           onBack={() => setActivePage("home")}
           onEdit={() => setActivePage("edit-profile")}
         />
+      ) : activePage === "buy-issue" ? (
+        <Buy />
       ) : (
         <Timeline
           posts={timelinePosts}
